@@ -1,0 +1,38 @@
+###
+Get http://localhost:3000/api/prescription
+
+###
+Get http://localhost:3000/api/prescription/1
+
+###
+POST http://localhost:3000/api/prescription
+Content-Type: application/json
+
+{
+    "Date": "2024-05-20",
+    "MedicineName": "Omeprazole",
+    "Dosage": "20mg วันละครั้ง",
+    "Note": "30นาทีหลังอาหาร"
+}
+
+###
+PUT http://localhost:3000/api/prescription/1
+Content-Type: application/json
+
+{
+    "Date": "2024-05-21",
+    "MedicineName": "ยาแก้ปวด",
+    "Dosage": "1ช้อนโต๊ะ",
+    "Note": "30นาทีหลังอาหาร"
+}
+
+###
+PATCH  http://localhost:3000/api/prescription/1
+Content-Type: application/json
+
+{
+    "MedicineName": "ยาแก้แพ้"
+}
+
+###
+DELETE http://localhost:3000/api/prescription/5

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",         // เปลี่ยนจาก NodeNext เป็น ESNext
+    "moduleResolution": "Bundler", // หรือ "Node" เพื่อให้หาไฟล์เจอโดยไม่ต้องใส่นามสกุล
+    "strict": true,
+    "verbatimModuleSyntax": false, // เปลี่ยนเป็น false เพื่อลดความเข้มงวด
+    "skipLibCheck": true,
+    "types": ["node"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+    "outDir": "./dist"
+  },
+  "exclude": ["node_modules"]
+}
